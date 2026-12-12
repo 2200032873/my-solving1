@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/2200032873/my-solving1/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/2200032873/my-solving1/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/2200032873/my-solving1/tree/master/0345-reverse-vowels-of-a-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -22,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/2200032873/my-solving1/tree/master/0345-reverse-vowels-of-a-string) |
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/2200032873/my-solving1/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
