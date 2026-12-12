@@ -8,10 +8,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/2200032873/my-solving1/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/2200032873/my-solving1/tree/master/0202-happy-number) |
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/2200032873/my-solving1/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/2200032873/my-solving1/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/2200032873/my-solving1/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/2200032873/my-solving1/tree/master/0345-reverse-vowels-of-a-string) |
@@ -26,5 +28,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/2200032873/my-solving1/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/2200032873/my-solving1/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
